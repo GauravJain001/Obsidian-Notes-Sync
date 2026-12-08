@@ -131,7 +131,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 Inbox/Build A LLM.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -150,7 +149,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00 Inbox/Build A LLM.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -193,7 +191,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00 Inbox/Build A LLM.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -230,8 +227,7 @@
               "title": "History"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -253,7 +249,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e43788c35eb5906e",
+  "active": "942e404a3b9450fb",
   "lastOpenFiles": [
     "00 Inbox/Build A LLM.md",
     "_Templates/Atomic Concepts Template.md",
